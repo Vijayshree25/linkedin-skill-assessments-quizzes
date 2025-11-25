@@ -1,0 +1,13 @@
+def remove_duplicates(nums):
+    """Return a list with duplicate elements removed, preserving order."""
+    seen = set()
+    result = []
+
+    for num in nums:
+        if num not in seen:
+            seen.add(num)
+            result.append(num)
+
+    return result
+
+
